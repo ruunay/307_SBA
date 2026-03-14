@@ -1,0 +1,144 @@
+/* ---------------- GLOBAL THEME (Sync with Index) ---------------- */
+:root {
+  --cream-bg: #fff7f5;
+  --soft-beige: #f3e5e1;
+  --soft-pink: #f6cfd5;
+  --rose-accent: #e8aab4;
+  --text-main: #4a3f3d;
+  --white: #ffffff;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  /* Matching the calming gradient from your homepage */
+  background: linear-gradient(to bottom, #fff7f5, #fbe6ea);
+  color: var(--text-main);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* NAVBAR (Same as Home for Consistency) */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: var(--white);
+  border-bottom: 1px solid var(--soft-beige);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.05);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 40px;
+}
+
+.logo-text {
+  font-size: 1.4rem;
+  letter-spacing: 3px;
+  color: var(--rose-accent);
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--rose-accent);
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 10%;
+}
+
+/* ---------------- ABOUT PAGE SPECIFICS ---------------- */
+
+.about-hero {
+  text-align: center;
+  padding: 60px 30px;
+  margin-bottom: 40px;
+  /* SBA 307: Added a CSS Animation for the "Drama" */
+  animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.about-hero h1 {
+  font-size: 2.8rem;
+  color: var(--rose-accent);
+  margin-bottom: 15px;
+}
+
+/* Mission Section */
+.mission-section {
+  background: white;
+  padding: 35px 40px;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0px 10px 30px rgba(232,170,180,0.15);
+}
+
+.mission-section h2 {
+  color: var(--rose-accent);
+  margin-bottom: 15px;
+}
+
+/* Founder Story */
+.founder-section {
+  padding: 20px;
+  margin-bottom: 40px;
+  max-width: 800px;
+}
+
+.founder-section h2 {
+  color: var(--rose-accent);
+  margin-bottom: 15px;
+}
+
+/* GIF section */
+.about-gif-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.about-gif {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  box-shadow: 0px 12px 30px rgba(0,0,0,0.08);
+}
+
+/* Footer (Matching Home) */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--soft-beige);
+  margin-top: 40px;
+}
